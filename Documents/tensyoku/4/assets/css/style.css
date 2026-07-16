@@ -7,8 +7,13 @@ body {
     line-height: 1.5;
     color: #333;
 }
+label, input, textarea, select, button {
+    cursor: pointer;
+}
 
-/* section */
+/* 
+section 
+*/
 .section {
     padding: 30px 15px;
 }
@@ -18,13 +23,195 @@ body {
     font-weight: bold;
     margin: 0 0 40px 0;
 }
-
-/* about */
+.section-button {
+    margin-top: 40px;
+    text-align: center;
+}
+/* 
+about 
+*/
 .about {
     margin: 0 ;
     display: flex;
 }
-.about-image {}
-.about-caption {}
-.about-headline {}
-.about-description {}
+/* .about-image {} */
+.about-caption {
+    padding-left: 15px;
+}
+.about-headline {
+    margin: 0 0 20px;
+    font-size: 30px;
+}
+/* .about-description {} */
+
+.section-secondary {
+    padding-bottom: 50px;
+    background-color: rgb(204, 204, 204);
+}
+.grid {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-item {
+    list-style: none;
+}
+.grid-col-2 > .grid-item {
+    width: 50%;
+}
+.grid-col-3 > .grid-item {
+    width: 33.33%;
+}
+.grid-col-4 > .grid-item {
+    width: 25%;
+}
+
+/* 
+feature
+*/
+
+.feature {
+    text-align: center;
+    padding: 0 15px;
+}
+.feature-headline {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.feature-image {
+    margin: 0 0 20px;
+}
+.feature-description {
+    margin: 0;
+    text-align: left;
+}
+
+
+/* card */
+
+
+.card {
+    padding: 0 10px;
+}
+.card-link {
+    display: block;
+    color: #333;
+    text-decoration: none;
+    position: relative;
+    transition: background-color .25s;
+}
+.card-link:hover {
+    background-color: #eee;
+}
+.card-label {
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: #999;
+    color: #fff;
+    display: block;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+.card-image {
+    width: 100%;
+    height: auto;
+}
+.card-info {
+    padding: 5px 10px;
+}
+/* .card-time {} */
+.card-headline {
+    margin: 0;
+}
+
+
+/* avator */
+
+.avator {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: start;
+    align-items: center;
+    padding: 10px;
+}
+.avator-name {
+    font-weight: bold;
+    padding-left: 15px;
+}
+.avator-iamge {
+    margin: 0;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+/* 
+button
+*/
+.button {
+    display: inline-block;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: black;
+    text-align: center;
+    padding: 15px 60px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 0 #bbb;
+    transition: box-shadow .25s;
+}
+.button:hover {
+    box-shadow: 0 0 0 #bbb;
+}
+
+
+/* 
+select
+ */
+
+ .select {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-width: 500px;
+ }
+ .input {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-width: 500px;
+ }
+ .radio {
+    margin: 0 10px;
+ }
+ .textarea {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-width: 500px;
+    min-height: 100px;
+ }
+
+
+/* 
+form
+ */
+
+/* .form {} */
+.form-table {
+    margin: 0 auto;
+}
+.form-table th {
+    padding: 10px;
+    text-align: left;
+}
+.form-table td {
+    padding: 10px;
+}
+.form-button {
+    margin: 20px;
+    text-align: center;
+}
