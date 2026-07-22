@@ -27,6 +27,10 @@ section
     margin-top: 40px;
     text-align: center;
 }
+
+.button {
+    border: 0;
+}
 /* 
 about 
 */
@@ -214,4 +218,15 @@ form
 .form-button {
     margin: 20px;
     text-align: center;
+}
+
+label, input, textarea, select, button {
+    cursor: pointer;
+    font-family: inherit;  /* 追加：親のフォントを継承 */
+    font-size: inherit;    /* 追加：文字サイズも継承 */
+}
+
+.button.button-submission {
+    background-color: rgb(155, 253, 245);
+    color: #333;
 }
